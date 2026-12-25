@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Forge AI — Game Development Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">F</div><div><b>FORGE AI</b><small>GAME DEVELOPMENT STUDIO</small></div></div>
+      <button class="new-project" id="newProject">＋ New project</button>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav active" data-tab="assistant">◈ AI Assistant</button>
+      <button class="nav" data-tab="projects">▦ Project ideas</button>
+      <button class="nav" data-tab="tools">⌘ Developer tools</button>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Studio ready <small>Connect your AI backend in config.js</small></div>
+    </aside>
+    <main class="main">
+      <header><div><span class="eyebrow">YOUR CREATIVE WORKBENCH</span><h1 id="pageTitle">What are we building today?</h1></div><div class="pill">● LOCAL STUDIO</div></header>
+      <section id="assistant" class="view active">
+        <div class="welcome panel">
+          <div class="orb">✦</div><div><h2>Bring your game idea to life.</h2><p>Describe a game, ask for scripts, plan levels, design characters, or troubleshoot code.</p></div>
+        </div>
+        <div class="quick-grid">
+          <button class="quick" data-prompt="Plan a complete game concept with a gameplay loop, progression, and a realistic first milestone."><b>✧ Create a game concept</b><small>Turn an idea into a build plan</small></button>
+          <button class="quick" data-prompt="Design a memorable player character, three enemies, and a boss with balanced abilities."><b>♙ Design characters</b><small>Heroes, enemies and bosses</small></button>
+          <button class="quick" data-prompt="Create a level design document with areas, objectives, obstacles, and rewards."><b>▤ Build a level</b><small>Maps, missions and puzzles</small></button>
+          <button class="quick" data-prompt="Help me write a clean, commented game script. Ask me which engine and language if needed."><b>⌘ Write game code</b><small>Scripts and explanations</small></button>
+        </div>
+        <div class="chat panel">
+          <div class="chat-head"><div><b>Forge AI Assistant</b><small>Ideas → plans → code → testing</small></div><button id="clearChat" class="ghost">Clear chat</button></div>
+          <div id="messages" class="messages"><div class="bubble assistant"><b>Forge AI</b><p>Hey! Tell me what kind of game you want to make. If you know the engine (Roblox, Unity, Unreal, or browser), include it. If not, I’ll help you choose.</p></div></div>
+          <div class="composer"><textarea id="prompt" rows="2" placeholder="Describe your game or ask for help…"></textarea><button id="send">Send ↑</button></div>
+          <div class="hint">Forge AI sends your messages to the backend endpoint configured in <code>config.js</code>.</div>
+        </div>
+      </section>
+      <section id="projects" class="view">
+        <div class="panel"><h2>Start with a direction</h2><p>Pick a starter brief, then send it to Forge AI to expand into a game design document.</p>
+          <div class="idea-list">
+            <button class="idea" data-prompt="Create a co-op survival game concept with crafting, exploration, and friendly progression."><b>Co-op survival</b><small>Explore, gather, craft and survive.</small></button>
+            <button class="idea" data-prompt="Create a 3D action-adventure game with exploration, quests, and a skill tree."><b>Action adventure</b><small>Quests, abilities and discovery.</small></button>
+            <button class="idea" data-prompt="Create a platformer with satisfying movement, creative hazards, and 10 level concepts."><b>Precision platformer</b><small>Movement, challenges and secrets.</small></button>
+            <button class="idea" data-prompt="Create a browser strategy game concept that can be built with HTML, CSS and JavaScript."><b>Browser strategy</b><small>A game that runs on the web.</small></button>
+          </div>
+        </div>
+      </section>
+      <section id="tools" class="view">
+        <div class="panel"><h2>Developer toolkit</h2><p>Use these prompts to get focused help. Always test generated code in a separate project before using it in a larger game.</p>
+          <div class="idea-list">
+            <button class="idea" data-prompt="Review this game code for bugs, explain each issue, and suggest a corrected version: [paste code]"><b>Bug fixer</b><small>Explain errors and propose fixes.</small></button>
+            <button class="idea" data-prompt="Create a step-by-step implementation plan for this feature, including scripts, dependencies, and tests: [describe feature]"><b>Feature planner</b><small>Break features into buildable tasks.</small></button>
+            <button class="idea" data-prompt="Write a test plan for my game including controls, edge cases, performance, and multiplayer checks if relevant."><b>Test planner</b><small>Catch problems before release.</small></button>
+            <button class="idea" data-prompt="Compare Roblox Studio, Unity, Unreal Engine, and browser development for my game idea. Explain the best starting choice."><b>Engine advisor</b><small>Choose a suitable platform.</small></button>
+          </div>
+        </div>
+      </section>
+      <footer>FORGE AI <span>•</span> Build thoughtfully. Test often. Keep creating.</footer>
+    </main>
+  </div>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
